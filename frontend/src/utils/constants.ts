@@ -7,7 +7,7 @@ export const PERSONAL_INFO = {
   github: 'https://github.com/Asif-Hussain',
   linkedin: 'https://linkedin.com/in/asif-hussain',
   status: 'Open for Full-Stack & AI Roles',
-  resumeUrl: '/static/resume/Asif_Hussain_Resume.pdf',
+  resumeUrl: '/Asif_Hussain_Resume.pdf',
 };
 
 export const SECTION_IDS = ['hero', 'about', 'skills', 'projects', 'timeline', 'contact'];

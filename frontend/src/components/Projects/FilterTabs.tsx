@@ -1,4 +1,5 @@
 import React from 'react';
+import { motion } from 'framer-motion';
 import type { ProjectCategoryFilter } from '@/stores/useFilterStore';
 
 interface FilterTabsProps {
@@ -13,7 +14,7 @@ export const FilterTabs: React.FC<FilterTabsProps> = ({
   const tabs: { label: string; value: ProjectCategoryFilter }[] = [
     { label: 'All Projects', value: 'all' },
     { label: 'Full-Stack', value: 'full-stack' },
-    { label: 'AI / ML', value: 'ai-ml' },
+    { label: 'AI/ML & RAG', value: 'ai-ml' },
     { label: '.NET', value: 'dotnet' },
   ];
 
@@ -25,13 +26,20 @@ export const FilterTabs: React.FC<FilterTabsProps> = ({
           <button
             key={tab.value}
             onClick={() => onSelectCategory(tab.value)}
-            className={`px-5 py-2.5 rounded-lg text-sm font-medium transition-all duration-200 ${
+            className={`relative px-5 py-2.5 rounded-xl text-sm font-semibold transition-colors duration-200 ${
               isActive
-                ? 'bg-accent-cyan text-bg-primary font-semibold shadow-md shadow-accent-cyan/20'
-                : 'bg-bg-tertiary/60 text-text-secondary hover:text-text-primary hover:bg-bg-tertiary border border-transparent'
+                ? 'text-slate-950 font-bold'
+                : 'text-slate-300 hover:text-white hover:bg-slate-900/60 border border-slate-800/60'
             }`}
           >
-            {tab.label}
+            {isActive && (
+              <motion.div
+                layoutId="activeProjectTab"
+                className="absolute inset-0 bg-gradient-to-r from-cyan-400 to-emerald-400 rounded-xl shadow-lg shadow-cyan-500/20"
+                transition={{ type: 'spring', stiffness: 400, damping: 30 }}
+              />
+            )}
+            <span className="relative z-10">{tab.label}</span>
           </button>
         );
       })}

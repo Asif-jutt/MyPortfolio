@@ -8,6 +8,9 @@ export interface Project {
   slug: string;
   summary: string;
   description_markdown: string;
+  problem_statement?: string;
+  architecture_breakdown?: string;
+  impact_metrics?: string[];
   tech_stack: string[];
   github_url: string | null;
   live_url: string | null;
