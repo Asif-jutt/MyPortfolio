@@ -127,12 +127,12 @@ export const MOCK_EXPERIENCES: Experience[] = [
     _id: 'exp-1',
     role: 'Bachelor of Science in Computer Science',
     organization: 'University of Engineering and Technology (UET), Lahore',
-    period: 'Academic Degree • CGPA: 3.07 / 4.00',
+    period: 'Academic Degree • CGPA: 3.12 / 4.00',
     entry_type: 'education',
     descriptions: [
       'Graduated with strong foundations in Data Structures, Algorithms, Software Engineering, Object-Oriented Programming, and Database Systems.',
       'Developed end-to-end desktop and web software systems as part of rigorous coursework and senior projects.',
-      'Achieved a CGPA of 3.07/4.00 while specializing in Full-Stack Web Development, .NET Architecture, and AI/Machine Learning.'
+      'Achieved a CGPA of 3.12/4.00 while specializing in Full-Stack Web Development, .NET Architecture, and AI/Machine Learning.'
     ],
     skills_used: ['Computer Science', 'Data Structures', 'OOP', 'Software Engineering', 'DBMS', 'Algorithms'],
     additional_info: 'UET Lahore Graduate',

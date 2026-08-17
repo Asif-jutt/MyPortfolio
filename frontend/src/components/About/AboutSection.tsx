@@ -6,10 +6,10 @@ import { Code2, Brain, Database, Award } from 'lucide-react';
 
 export const AboutSection: React.FC = () => {
   const stats = [
-    { label: 'Projects Completed', value: '4+', icon: <Code2 className="w-5 h-5 text-accent-cyan" /> },
+    { label: 'Projects Completed', value: '20+', icon: <Code2 className="w-5 h-5 text-accent-cyan" /> },
     { label: 'Core Skills', value: '20+', icon: <Brain className="w-5 h-5 text-accent-purple" /> },
     { label: 'Databases', value: 'MongoDB & SQL', icon: <Database className="w-5 h-5 text-accent-emerald" /> },
-    { label: 'Academic CGPA', value: '3.07 / 4.00', icon: <Award className="w-5 h-5 text-accent-orange" /> },
+    { label: 'Academic CGPA', value: '3.12 / 4.00', icon: <Award className="w-5 h-5 text-accent-orange" /> },
   ];
 
   return (

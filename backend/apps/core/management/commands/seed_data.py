@@ -182,10 +182,10 @@ class Command(BaseCommand):
                 'descriptions': [
                     'Pursuing BS in Computer Science with a focus on software engineering and AI',
                     'Core coursework: Data Structures, Algorithms, OOP, Database Systems, Operating Systems',
-                    'Maintaining a CGPA of 3.07/4.00',
+                    'Maintaining a CGPA of 3.12/4.00',
                 ],
                 'skills_used': ['Python', 'C++', 'C', 'JavaScript', 'SQL'],
-                'additional_info': 'CGPA: 3.07/4.00',
+                'additional_info': 'CGPA: 3.12/4.00',
                 'display_order': 0,
             },
             {
